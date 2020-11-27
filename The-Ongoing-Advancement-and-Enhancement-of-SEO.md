@@ -2,7 +2,7 @@
 
 Many digital marketing strategies have been introduced in recent years, with some of them effectively and successfully proven themselves to be more powerful and more successful than others across the board and around the globe. And one of these digital marketing strategies has managed to prove its value even against all odds as it has been ridiculed and criticised from the moment that it was introduced to the world. This is a digital marketing strategy that has more than proven its value and that continues to do so even, and especially, today.
 
-**The rise of search engine optimisation **
+**The rise of search engine optimisation**
 
 Search engine optimisation is an effort of digital marketing that was designed and intended to allow for businesses to achieve longevity and success through authentic optimisation in search engines online. And while this is a simple practice and a very simple motive, search engine optimisation was easy to take advantage of and so individuals quickly did so and thus the less than ideal reputation  search engine optimisation began to take place. It is a reputation that has continued to be met with more challenges, however we are finally beginning to see the light at the end of the tunnel.
 
